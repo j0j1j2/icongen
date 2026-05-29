@@ -8,6 +8,11 @@ icongen "Safari" safari.png 64
 icongen /Applications/Visual\ Studio\ Code.app vscode.png 128
 ```
 
+Real per-space app icons in SketchyBar, powered by `icongen`
+([example](examples/sketchybar)):
+
+![SketchyBar showing real per-space app icons](docs/sketchybar-demo.png)
+
 ## Why
 
 Extracting a macOS app icon from the command line is surprisingly awkward:
