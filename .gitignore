@@ -1,3 +1,6 @@
 bin/
 *.png
 .DS_Store
+
+# but keep documentation images
+!docs/*.png
